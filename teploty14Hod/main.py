@@ -17,5 +17,5 @@ teploty.append(5.7)
 teploty
 print(teploty)
 print(f"Průměrná teplota je {prumerna_hodnota(teploty)}")
-teploty2 = [18, 16, 15, 12, 7.7, 8.2, 6.3]
+teploty2 = [18, 16, 15, 12, 7.7, 8.2, 6.3, 2.4, 10.6]
 print(f"Průměrná teplota je {prumerna_hodnota(teploty2)}")
