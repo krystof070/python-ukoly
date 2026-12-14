@@ -23,3 +23,5 @@ while tip != tajne_cislo:
         pokusy -= 1
         print(f"Gratuluji! Uhodl jsi číslo {tajne_cislo}, zbylo ti {pokusy} pokusů.")
         break
+    else:
+        print("Zadal jsi číslo mimo rozsah (1–20)!")
